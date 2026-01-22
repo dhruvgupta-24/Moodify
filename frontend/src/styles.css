@@ -399,9 +399,8 @@ nav button:hover {
 }
 
 .login-card h1 {
-  font-size: 32px;
-  margin-bottom: 10px;
   background: linear-gradient(135deg, #1db954 0%, #1ed760 100%);
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
